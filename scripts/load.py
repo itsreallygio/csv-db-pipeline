@@ -84,9 +84,6 @@ if __name__ == "__main__":
         r"C:\Computer Science\Projects\csv-db-pipeline\data\raw\ai_student_impact_dataset.csv"
     )
 
-    #transformer = DataTransformer(extractor)
-    #cleaned_df = transformer.transform()
-
     loader = DatabaseLoader(
         database=os.getenv("POSTGRES_DB", "student_analytics"),
         username=os.getenv("POSTGRES_USER", "postgres"),
