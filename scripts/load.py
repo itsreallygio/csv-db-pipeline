@@ -87,7 +87,7 @@ if __name__ == "__main__":
     loader = DatabaseLoader(
         database=os.getenv("POSTGRES_DB", "student_analytics"),
         username=os.getenv("POSTGRES_USER", "postgres"),
-        password=os.getenv("POSTGRES_PASSWORD", "Password"),
+        password=os.getenv("POSTGRES_PASSWORD", "password"),
         host=os.getenv("POSTGRES_HOST", "127.0.0.1"),
         port=int(os.getenv("POSTGRES_PORT", "5432")),
     )
