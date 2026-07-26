@@ -198,9 +198,3 @@ ORDER BY perceived_ai_dependency;
 * Modular Project Structure
 * Version Control with Git
 * Documentation
-
----
-
-## Resume Description
-
-Engineered a CSV-to-PostgreSQL ETL pipeline with automated data extraction, transformation, validation, and database loading using Python, pandas, PostgreSQL, and SQLAlchemy.
